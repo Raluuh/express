@@ -1,0 +1,38 @@
+export const vehicles = [
+  {
+    id: "1",
+    sellerId: "seller-1",
+    sellerName: "Mlimani Motors",
+    brand: "Toyota",
+    model: "Land Cruiser V8",
+    year: 2023,
+    mileage: 56000,
+    price: 120000,
+    views: 0,
+    listingStatus: "ACTIVE",
+    inspectionStatus: "PENDING",
+    inspectionScore: 0,
+    location: "Dar es Salaam",
+    fuel: "Diesel",
+    image:
+      "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=80",
+  },
+  {
+    id: "2",
+    sellerId: "seller-1",
+    sellerName: "Mlimani Motors",
+    brand: "BMW",
+    model: "X5",
+    year: 2024,
+    mileage: 12000,
+    price: 95000,
+    views: 0,
+    listingStatus: "ACTIVE",
+    inspectionStatus: "PENDING",
+    inspectionScore: 0,
+    location: "Arusha",
+    fuel: "Petrol",
+    image:
+      "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1200&q=80",
+  },
+];
